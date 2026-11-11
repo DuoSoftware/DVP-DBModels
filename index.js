@@ -75,6 +75,7 @@ var models = [
     'ApplicationErrors',
     'Extension',
     'Trunk',
+    'SMPPGateway',
     'SipUACEndpoint',
     'SipNetworkProfile',
     'Schedule',
